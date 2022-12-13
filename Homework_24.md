@@ -1,6 +1,6 @@
 ### Установите на компьютере allure
 * https://docs.qameta.io/allure-report/#_installing_a_commandline
-* для работы необходимо, чтобы была установлена java - openjdk-17-jre  
+* для работы необходимо, чтобы была установлена java - openjdk-11-jre (https://aka.ms/download-jdk/microsoft-jdk-11.0.17-windows-x64.msi)  
   
 ### Добавьте в Python модуль для работы с Allure
 `pip install allure-pytest`
